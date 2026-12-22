@@ -1,0 +1,932 @@
+[
+  {
+    "doctor_id": "DOC-101",
+    "full_name": "Dr. Diya Rao",
+    "specialty": "Paediatrics",
+    "facility_id": "FAC-05",
+    "experience_years": 20,
+    "consultation_fee_inr": 1050,
+    "qualifications": [
+      "MBBS",
+      "MS",
+      "MCh"
+    ],
+    "active_status": true,
+    "joined_date": "2023-02-04"
+  },
+  {
+    "doctor_id": "DOC-102",
+    "full_name": "Dr. Harsh Iyer",
+    "specialty": "Paediatrics",
+    "facility_id": "FAC-09",
+    "experience_years": 7,
+    "consultation_fee_inr": 1200,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2019-04-19"
+  },
+  {
+    "doctor_id": "DOC-103",
+    "full_name": "Dr. Gaurav Malhotra",
+    "specialty": "cardiology ",
+    "facility_id": "FAC-02",
+    "experience_years": 7,
+    "consultation_fee_inr": 1850,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2024-12-19"
+  },
+  {
+    "doctor_id": "DOC-104",
+    "full_name": "Dr. Isha Patel",
+    "specialty": "Neurology",
+    "facility_id": "FAC-06",
+    "experience_years": 18,
+    "consultation_fee_inr": 1650,
+    "qualifications": [
+      "MBBS",
+      "DNB",
+      "DM"
+    ],
+    "active_status": true,
+    "joined_date": "2022-05-14"
+  },
+  {
+    "doctor_id": "DOC-105",
+    "full_name": "Dr. Shreya Malhotra",
+    "specialty": "Cardiology",
+    "facility_id": "FAC-07",
+    "experience_years": 25,
+    "consultation_fee_inr": 1800,
+    "qualifications": [
+      "MBBS",
+      "MS",
+      "DM"
+    ],
+    "active_status": true,
+    "joined_date": "2023-11-21"
+  },
+  {
+    "doctor_id": "DOC-106",
+    "full_name": "Dr. Karan Choudhary",
+    "specialty": "Paediatrics",
+    "facility_id": "FAC-01",
+    "experience_years": 27,
+    "consultation_fee_inr": "₹1,450",
+    "qualifications": [
+      "MBBS",
+      "MD"
+    ],
+    "active_status": true,
+    "joined_date": "2018-05-27"
+  },
+  {
+    "doctor_id": "DOC-107",
+    "full_name": "Dr. Priya Mehta",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-08",
+    "experience_years": 25,
+    "consultation_fee_inr": 1200,
+    "qualifications": [
+      "MBBS",
+      "MD",
+      "MCh"
+    ],
+    "active_status": true,
+    "joined_date": "2024-01-16"
+  },
+  {
+    "doctor_id": "DOC-108",
+    "full_name": "Dr. Priya Nair",
+    "specialty": "Ortho",
+    "facility_id": "FAC-01",
+    "experience_years": 10,
+    "consultation_fee_inr": 1350,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2021-08-11"
+  },
+  {
+    "doctor_id": "DOC-109",
+    "full_name": "Dr. Gaurav Mehta",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-10",
+    "experience_years": 22,
+    "consultation_fee_inr": 1200,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2022-08-07"
+  },
+  {
+    "doctor_id": "DOC-110",
+    "full_name": "Dr. Pranav Nair",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-04",
+    "experience_years": 15,
+    "consultation_fee_inr": 1200,
+    "qualifications": [
+      "MBBS",
+      "MS",
+      "MCh"
+    ],
+    "active_status": true,
+    "joined_date": "2023-07-17"
+  },
+  {
+    "doctor_id": "DOC-111",
+    "full_name": "Dr. Shreya Bhatia",
+    "specialty": "Paediatrics",
+    "facility_id": "FAC-07",
+    "experience_years": 25,
+    "consultation_fee_inr": 1150,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2018-03-08"
+  },
+  {
+    "doctor_id": "DOC-112",
+    "full_name": "Dr. Karan Saxena",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-02",
+    "experience_years": 5,
+    "consultation_fee_inr": "1200",
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2023-10-08"
+  },
+  {
+    "doctor_id": "DOC-113",
+    "full_name": "Dr. Priya Bhatia",
+    "specialty": "Cardiology",
+    "facility_id": "FAC-01",
+    "experience_years": 4,
+    "consultation_fee_inr": 1650,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": false,
+    "joined_date": "2024-07-27"
+  },
+  {
+    "doctor_id": "DOC-114",
+    "full_name": "Dr. Deepak Malhotra",
+    "specialty": "Pathology & Diagnostics",
+    "facility_id": "FAC-10",
+    "experience_years": 3,
+    "consultation_fee_inr": 850,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": false,
+    "joined_date": "2020-01-19"
+  },
+  {
+    "doctor_id": "DOC-115",
+    "full_name": "Dr. Gaurav Choudhary",
+    "specialty": "INTERNAL MEDICINE",
+    "facility_id": "FAC-05",
+    "experience_years": 6,
+    "consultation_fee_inr": 900,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2019-08-12"
+  },
+  {
+    "doctor_id": "DOC-116",
+    "full_name": "Dr. Pooja Agarwal",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-02",
+    "experience_years": 18,
+    "consultation_fee_inr": 1700,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2024-12-01"
+  },
+  {
+    "doctor_id": "DOC-117",
+    "full_name": "Dr. Aditya Sharma",
+    "specialty": "Pathology & Diagnostics",
+    "facility_id": "FAC-07",
+    "experience_years": 10,
+    "consultation_fee_inr": 1000,
+    "qualifications": [
+      "MBBS",
+      "MD"
+    ],
+    "active_status": true,
+    "joined_date": "2021-02-06"
+  },
+  {
+    "doctor_id": "DOC-118",
+    "full_name": "Dr. Shreya Sharma",
+    "specialty": "Dermatology",
+    "facility_id": "FAC-02",
+    "experience_years": 13,
+    "consultation_fee_inr": 1050,
+    "qualifications": [
+      "MBBS",
+      "MS",
+      "DM"
+    ],
+    "active_status": true,
+    "joined_date": "2021-02-08"
+  },
+  {
+    "doctor_id": "DOC-119",
+    "full_name": "Dr. Manish Agarwal",
+    "specialty": "Internal Medicine",
+    "facility_id": "FAC-07",
+    "experience_years": 7,
+    "consultation_fee_inr": 850,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2024-10-16"
+  },
+  {
+    "doctor_id": "DOC-120",
+    "full_name": "Dr. Vivaan Nair",
+    "specialty": "Internal Medicine",
+    "facility_id": "FAC-07",
+    "experience_years": 11,
+    "consultation_fee_inr": "₹950",
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2022-04-01"
+  },
+  {
+    "doctor_id": "DOC-121",
+    "full_name": "Dr. Neha Singh",
+    "specialty": "Internal Medicine",
+    "facility_id": "FAC-02",
+    "experience_years": 11,
+    "consultation_fee_inr": 850,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2022-08-22"
+  },
+  {
+    "doctor_id": "DOC-122",
+    "full_name": "Dr. Sunita Choudhary",
+    "specialty": "Pediatrics",
+    "facility_id": "FAC-03",
+    "experience_years": 17,
+    "consultation_fee_inr": 2150,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2021-02-01"
+  },
+  {
+    "doctor_id": "DOC-123",
+    "full_name": "Dr. Vikram Mehta",
+    "specialty": "Internal Medicine",
+    "facility_id": "FAC-02",
+    "experience_years": 26,
+    "consultation_fee_inr": 1000,
+    "qualifications": [
+      "MBBS",
+      "MD",
+      "Fellowship (UK)"
+    ],
+    "active_status": true,
+    "joined_date": "2022-09-20"
+  },
+  {
+    "doctor_id": "DOC-124",
+    "full_name": "Dr. Aarav Mehta",
+    "specialty": "Pathology & Diagnostics",
+    "facility_id": "FAC-05",
+    "experience_years": 10,
+    "consultation_fee_inr": 600,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": false,
+    "joined_date": "2020-01-29"
+  },
+  {
+    "doctor_id": "DOC-125",
+    "full_name": "Dr. Ritika Bhatia",
+    "specialty": "Paediatrics",
+    "facility_id": "FAC-09",
+    "experience_years": 27,
+    "consultation_fee_inr": 1050,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2020-04-26"
+  },
+  {
+    "doctor_id": "DOC-126",
+    "full_name": "Dr. Sneha Verma",
+    "specialty": "Internal Medicine",
+    "facility_id": "FAC-03",
+    "experience_years": 9,
+    "consultation_fee_inr": 900,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2023-02-28"
+  },
+  {
+    "doctor_id": "DOC-127",
+    "full_name": "Dr. Nikhil Gupta",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-06",
+    "experience_years": 10,
+    "consultation_fee_inr": 1750,
+    "qualifications": [
+      "MBBS",
+      "MD"
+    ],
+    "active_status": true,
+    "joined_date": "2024-07-26"
+  },
+  {
+    "doctor_id": "DOC-128",
+    "full_name": "Dr. Deepak Reddy",
+    "specialty": "Neurology",
+    "facility_id": "FAC-08",
+    "experience_years": 9,
+    "consultation_fee_inr": 2200,
+    "qualifications": [
+      "MBBS",
+      "MD"
+    ],
+    "active_status": true,
+    "joined_date": "2023-10-19"
+  },
+  {
+    "doctor_id": "DOC-129",
+    "full_name": "Dr. Ritika Malhotra",
+    "specialty": "Dermatology",
+    "facility_id": "FAC-05",
+    "experience_years": 5,
+    "consultation_fee_inr": 1200,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2023-04-06"
+  },
+  {
+    "doctor_id": "DOC-130",
+    "full_name": "Dr. Suresh Agarwal",
+    "specialty": "Endocrinology",
+    "facility_id": "FAC-02",
+    "experience_years": 13,
+    "consultation_fee_inr": 1500,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2019-04-30"
+  },
+  {
+    "doctor_id": "DOC-131",
+    "full_name": "Dr. Vivaan Agarwal",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-03",
+    "experience_years": 23,
+    "consultation_fee_inr": "1600 INR",
+    "qualifications": [
+      "MBBS",
+      "MS",
+      "Fellowship (UK)"
+    ],
+    "active_status": false,
+    "joined_date": "2023-02-10"
+  },
+  {
+    "doctor_id": "DOC-132",
+    "full_name": "Dr. Rohan Choudhary",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-05",
+    "experience_years": 19,
+    "consultation_fee_inr": 1400,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2022-01-04"
+  },
+  {
+    "doctor_id": "DOC-133",
+    "full_name": "Dr. Ananya Kulkarni",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-02",
+    "experience_years": 19,
+    "consultation_fee_inr": 1150,
+    "qualifications": [
+      "MBBS",
+      "MD",
+      "Fellowship (UK)"
+    ],
+    "active_status": true,
+    "joined_date": "2022-01-25"
+  },
+  {
+    "doctor_id": "DOC-134",
+    "full_name": "Dr. Pranav Kapoor",
+    "specialty": "Endocrinology",
+    "facility_id": "FAC-09",
+    "experience_years": 20,
+    "consultation_fee_inr": 1150,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2018-09-22"
+  },
+  {
+    "doctor_id": "DOC-135",
+    "full_name": "Dr. Harsh Sharma",
+    "specialty": "Cardiology",
+    "facility_id": "FAC-10",
+    "experience_years": 6,
+    "consultation_fee_inr": 1750,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2019-05-26"
+  },
+  {
+    "doctor_id": "DOC-136",
+    "full_name": "Dr. Rajesh Mehta",
+    "specialty": "Internal Medicine",
+    "facility_id": "FAC-04",
+    "experience_years": 16,
+    "consultation_fee_inr": 1200,
+    "qualifications": [
+      "MBBS",
+      "DNB",
+      "DM"
+    ],
+    "active_status": true,
+    "joined_date": "2023-03-02"
+  },
+  {
+    "doctor_id": "DOC-137",
+    "full_name": "Dr. Pooja Verma",
+    "specialty": "Endocrinology",
+    "facility_id": "FAC-08",
+    "experience_years": 28,
+    "consultation_fee_inr": 1200,
+    "qualifications": [
+      "MBBS",
+      "DNB",
+      "MCh"
+    ],
+    "active_status": true,
+    "joined_date": "2019-10-03"
+  },
+  {
+    "doctor_id": "DOC-138",
+    "full_name": "Dr. Manish Saxena",
+    "specialty": "Internal Medicine",
+    "facility_id": "FAC-09",
+    "experience_years": 20,
+    "consultation_fee_inr": 1100,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2024-07-21"
+  },
+  {
+    "doctor_id": "DOC-139",
+    "full_name": "Dr. Shreya Reddy",
+    "specialty": "Endocrinology",
+    "facility_id": "FAC-07",
+    "experience_years": 17,
+    "consultation_fee_inr": 1450,
+    "qualifications": [
+      "MBBS",
+      "MD",
+      "MCh"
+    ],
+    "active_status": true,
+    "joined_date": "2023-11-02"
+  },
+  {
+    "doctor_id": "DOC-140",
+    "full_name": "Dr. Isha Gupta",
+    "specialty": "Cardiology",
+    "facility_id": "FAC-07",
+    "experience_years": 16,
+    "consultation_fee_inr": 1550,
+    "qualifications": [
+      "MBBS",
+      "MD",
+      "DM"
+    ],
+    "active_status": true,
+    "joined_date": "2019-08-13"
+  },
+  {
+    "doctor_id": "DOC-141",
+    "full_name": "Dr. Suresh Kapoor",
+    "specialty": "Neurology",
+    "facility_id": "FAC-09",
+    "experience_years": 5,
+    "consultation_fee_inr": 2100,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2025-02-11"
+  },
+  {
+    "doctor_id": "DOC-142",
+    "full_name": "Dr. Siddharth Bhatia",
+    "specialty": "Endocrinology",
+    "facility_id": "FAC-03",
+    "experience_years": 4,
+    "consultation_fee_inr": 1100,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2018-08-22"
+  },
+  {
+    "doctor_id": "DOC-143",
+    "full_name": "Dr. Nikhil Saxena",
+    "specialty": "Endocrinology",
+    "facility_id": "FAC-05",
+    "experience_years": 26,
+    "consultation_fee_inr": 1200,
+    "qualifications": [
+      "MBBS",
+      "DNB",
+      "Fellowship (UK)"
+    ],
+    "active_status": true,
+    "joined_date": "2022-10-25"
+  },
+  {
+    "doctor_id": "DOC-144",
+    "full_name": "Dr. Gaurav Verma",
+    "specialty": "Endocrinology",
+    "facility_id": "FAC-06",
+    "experience_years": 10,
+    "consultation_fee_inr": 1550,
+    "qualifications": [
+      "MBBS",
+      "MD"
+    ],
+    "active_status": true,
+    "joined_date": "2023-06-21"
+  },
+  {
+    "doctor_id": "DOC-145",
+    "full_name": "Dr. Aarav Rao",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-03",
+    "experience_years": 10,
+    "consultation_fee_inr": 1450,
+    "qualifications": [
+      "MBBS",
+      "MD"
+    ],
+    "active_status": true,
+    "joined_date": "2018-05-19"
+  },
+  {
+    "doctor_id": "DOC-146",
+    "full_name": "Dr. Kabir Deshmukh",
+    "specialty": "Neurology",
+    "facility_id": "FAC-05",
+    "experience_years": 22,
+    "consultation_fee_inr": 2150,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": false,
+    "joined_date": "2018-10-10"
+  },
+  {
+    "doctor_id": "DOC-147",
+    "full_name": "Dr. Harsh Singh",
+    "specialty": "Pathology & Diagnostics",
+    "facility_id": "FAC-09",
+    "experience_years": 5,
+    "consultation_fee_inr": 750,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2021-07-16"
+  },
+  {
+    "doctor_id": "DOC-148",
+    "full_name": "Dr. Kabir Sharma",
+    "specialty": "Dermatology",
+    "facility_id": "FAC-06",
+    "experience_years": 19,
+    "consultation_fee_inr": 800,
+    "qualifications": [
+      "MBBS",
+      "MS",
+      "DM"
+    ],
+    "active_status": true,
+    "joined_date": "2018-07-03"
+  },
+  {
+    "doctor_id": "DOC-149",
+    "full_name": "Dr. Kavya Deshmukh",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-07",
+    "experience_years": 24,
+    "consultation_fee_inr": 1750,
+    "qualifications": [
+      "MBBS",
+      "DNB",
+      "Fellowship (UK)"
+    ],
+    "active_status": true,
+    "joined_date": "2022-02-11"
+  },
+  {
+    "doctor_id": "DOC-150",
+    "full_name": "Dr. Shreya Verma",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-09",
+    "experience_years": 26,
+    "consultation_fee_inr": 1150,
+    "qualifications": [
+      "MBBS",
+      "MD",
+      "DM"
+    ],
+    "active_status": true,
+    "joined_date": "2021-10-23"
+  },
+  {
+    "doctor_id": "DOC-151",
+    "full_name": "Dr. Sunita Sharma",
+    "specialty": "Cardiology",
+    "facility_id": "FAC-08",
+    "experience_years": 17,
+    "consultation_fee_inr": 2000,
+    "qualifications": [
+      "MBBS",
+      "DNB",
+      "DM"
+    ],
+    "active_status": true,
+    "joined_date": "2021-09-16"
+  },
+  {
+    "doctor_id": "DOC-152",
+    "full_name": "Dr. Aditya Malhotra",
+    "specialty": "Dermatology",
+    "facility_id": "FAC-08",
+    "experience_years": 17,
+    "consultation_fee_inr": 1000,
+    "qualifications": [
+      "MBBS",
+      "MD"
+    ],
+    "active_status": true,
+    "joined_date": "2024-11-16"
+  },
+  {
+    "doctor_id": "DOC-153",
+    "full_name": "Dr. Kavya Gupta",
+    "specialty": "Dermatology",
+    "facility_id": "FAC-03",
+    "experience_years": 17,
+    "consultation_fee_inr": 1150,
+    "qualifications": [
+      "MBBS",
+      "MD",
+      "MCh"
+    ],
+    "active_status": true,
+    "joined_date": "2024-02-21"
+  },
+  {
+    "doctor_id": "DOC-154",
+    "full_name": "Dr. Neha Kulkarni",
+    "specialty": "Pathology & Diagnostics",
+    "facility_id": "FAC-01",
+    "experience_years": 26,
+    "consultation_fee_inr": 900,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2023-10-08"
+  },
+  {
+    "doctor_id": "DOC-155",
+    "full_name": "Dr. Ananya Menon",
+    "specialty": "Dermatology",
+    "facility_id": "FAC-02",
+    "experience_years": 14,
+    "consultation_fee_inr": 1100,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": false,
+    "joined_date": "2019-04-01"
+  },
+  {
+    "doctor_id": "DOC-156",
+    "full_name": "Dr. Pooja Gupta",
+    "specialty": "Cardiology",
+    "facility_id": "FAC-06",
+    "experience_years": 19,
+    "consultation_fee_inr": 1500,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2018-01-23"
+  },
+  {
+    "doctor_id": "DOC-157",
+    "full_name": "Dr. Rohan Kapoor",
+    "specialty": "Dermatology",
+    "facility_id": "FAC-06",
+    "experience_years": 12,
+    "consultation_fee_inr": 1250,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2018-10-24"
+  },
+  {
+    "doctor_id": "DOC-158",
+    "full_name": "Dr. Sunita Joshi",
+    "specialty": "Internal Medicine",
+    "facility_id": "FAC-08",
+    "experience_years": 6,
+    "consultation_fee_inr": 1200,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2022-06-27"
+  },
+  {
+    "doctor_id": "DOC-159",
+    "full_name": "Dr. Nikhil Iyer",
+    "specialty": "Orthopaedics",
+    "facility_id": "FAC-05",
+    "experience_years": 12,
+    "consultation_fee_inr": 1750,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2022-02-24"
+  },
+  {
+    "doctor_id": "DOC-160",
+    "full_name": "Dr. Manish Choudhary",
+    "specialty": "Dermatology",
+    "facility_id": "FAC-08",
+    "experience_years": 11,
+    "consultation_fee_inr": 850,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2021-04-10"
+  },
+  {
+    "doctor_id": "DOC-101",
+    "full_name": "Dr. Diya Rao",
+    "specialty": "Paediatrics",
+    "facility_id": "FAC-05",
+    "experience_years": 20,
+    "consultation_fee_inr": 1050,
+    "qualifications": [
+      "MBBS",
+      "MS",
+      "MCh"
+    ],
+    "active_status": true,
+    "joined_date": "2023-02-04"
+  },
+  {
+    "doctor_id": "DOC-111",
+    "full_name": "Dr. Shreya Bhatia",
+    "specialty": "Paediatrics",
+    "facility_id": "FAC-07",
+    "experience_years": 25,
+    "consultation_fee_inr": 1150,
+    "qualifications": [
+      "MBBS",
+      "DNB"
+    ],
+    "active_status": true,
+    "joined_date": "2018-03-08"
+  },
+  {
+    "doctor_id": "DOC-126",
+    "full_name": "Dr. Sneha Verma",
+    "specialty": "Internal Medicine",
+    "facility_id": "FAC-03",
+    "experience_years": 9,
+    "consultation_fee_inr": 900,
+    "qualifications": [
+      "MBBS",
+      "MS"
+    ],
+    "active_status": true,
+    "joined_date": "2023-02-28"
+  },
+  {
+    "doctor_id": "DOC-991",
+    "full_name": "Dr. Ghost Entry",
+    "specialty": "Cardiology",
+    "facility_id": "FAC-99",
+    "experience_years": 9,
+    "consultation_fee_inr": 1500,
+    "qualifications": [
+      "MBBS",
+      "MD"
+    ],
+    "active_status": true,
+    "joined_date": "2024-03-15"
+  },
+  {
+    "doctor_id": "DOC-992",
+    "full_name": "Dr. Negative Fee",
+    "specialty": "Dermatology",
+    "facility_id": "FAC-02",
+    "experience_years": 6,
+    "consultation_fee_inr": -800,
+    "qualifications": [
+      "MBBS",
+      "MD"
+    ],
+    "active_status": true,
+    "joined_date": "2024-06-01"
+  }
+]

@@ -1,0 +1,344 @@
+{
+  "Q1_compound_filter": {
+    "total_matching_documents": 34,
+    "sample_top_5": [
+      {
+        "appointment_id": "APT-10701",
+        "appointment_date": "2026-03-07",
+        "facility_id": "FAC-02",
+        "total_bill_inr": 11050,
+        "diagnostic_test_count": 3
+      },
+      {
+        "appointment_id": "APT-11077",
+        "appointment_date": "2026-03-18",
+        "facility_id": "FAC-01",
+        "total_bill_inr": 10150,
+        "diagnostic_test_count": 3
+      },
+      {
+        "appointment_id": "APT-11102",
+        "appointment_date": "2026-02-23",
+        "facility_id": "FAC-01",
+        "total_bill_inr": 10050,
+        "diagnostic_test_count": 3
+      },
+      {
+        "appointment_id": "APT-10071",
+        "appointment_date": "2026-03-06",
+        "facility_id": "FAC-02",
+        "total_bill_inr": 9800,
+        "diagnostic_test_count": 3
+      },
+      {
+        "appointment_id": "APT-10751",
+        "appointment_date": "2026-02-19",
+        "facility_id": "FAC-01",
+        "total_bill_inr": 9550,
+        "diagnostic_test_count": 2
+      }
+    ]
+  },
+  "Q2_projection_embedded": {
+    "total_matching_patients": 60,
+    "sample_first_5": [
+      {
+        "patient_id": "PAT-1002",
+        "full_name": "Arjun Reddy",
+        "city": "Bengaluru",
+        "insurer_name": "Star Health",
+        "emergency_phone": "+91-8460887961"
+      },
+      {
+        "patient_id": "PAT-1005",
+        "full_name": "Suresh Kapoor",
+        "city": "Bengaluru",
+        "insurer_name": "HDFC ERGO",
+        "emergency_phone": "+91-8381999942"
+      },
+      {
+        "patient_id": "PAT-1008",
+        "full_name": "Sunita Rao",
+        "city": "Bengaluru",
+        "insurer_name": "Care Health",
+        "emergency_phone": "+91-8299853375"
+      },
+      {
+        "patient_id": "PAT-1021",
+        "full_name": "Karan Joshi",
+        "city": "Bengaluru",
+        "insurer_name": "HDFC ERGO",
+        "emergency_phone": "+91-7122324093"
+      },
+      {
+        "patient_id": "PAT-1033",
+        "full_name": "Suresh Saxena",
+        "city": "Bengaluru",
+        "insurer_name": "HDFC ERGO",
+        "emergency_phone": "+91-8116292250"
+      }
+    ]
+  },
+  "Q3_sort_top5_bills": [
+    {
+      "appointment_id": "APT-10559",
+      "appointment_date": "2026-03-12",
+      "doctor_id": "DOC-153",
+      "facility_id": "FAC-03",
+      "consultation_fee_inr": 1150,
+      "total_bill_inr": 11650,
+      "tests_ordered": [
+        "TST-USG",
+        "TST-MRI",
+        "TST-ECHO"
+      ]
+    },
+    {
+      "appointment_id": "APT-10325",
+      "appointment_date": "2025-10-28",
+      "doctor_id": "DOC-128",
+      "facility_id": "FAC-08",
+      "consultation_fee_inr": 2200,
+      "total_bill_inr": 11050,
+      "tests_ordered": [
+        "TST-MRI",
+        "TST-KFT",
+        "TST-VITD"
+      ]
+    },
+    {
+      "appointment_id": "APT-10701",
+      "appointment_date": "2026-03-07",
+      "doctor_id": "DOC-130",
+      "facility_id": "FAC-02",
+      "consultation_fee_inr": 1500,
+      "total_bill_inr": 11050,
+      "tests_ordered": [
+        "TST-MRI",
+        "TST-VITD",
+        "TST-USG"
+      ]
+    },
+    {
+      "appointment_id": "APT-10192",
+      "appointment_date": "2025-05-22",
+      "doctor_id": "DOC-113",
+      "facility_id": "FAC-01",
+      "consultation_fee_inr": 1650,
+      "total_bill_inr": 11000,
+      "tests_ordered": [
+        "TST-CBC",
+        "TST-ECHO",
+        "TST-MRI"
+      ]
+    },
+    {
+      "appointment_id": "APT-11616",
+      "appointment_date": "2025-12-18",
+      "doctor_id": "DOC-105",
+      "facility_id": "FAC-07",
+      "consultation_fee_inr": 1800,
+      "total_bill_inr": 10850,
+      "tests_ordered": [
+        "TST-MRI",
+        "TST-THYR",
+        "TST-USG"
+      ]
+    }
+  ],
+  "Q4_counts_and_null_audit": {
+    "appointments_by_status": {
+      "Completed": 1568,
+      "Cancelled": 299,
+      "No-Show": 133
+    },
+    "completed_with_vitals": 1568,
+    "non_completed_with_valid_null_vitals": 432,
+    "patients_insured": 262,
+    "patients_self_pay_valid_null_policy": 138
+  },
+  "Q5_embedded_diagnostic_revenue": {
+    "total_diagnostic_orders": 1954,
+    "total_diagnostic_revenue_inr": 2940800,
+    "top_6_tests_by_revenue": [
+      {
+        "test_code": "TST-MRI",
+        "test_name": "MRI Scan (Single Region)",
+        "category": "Radiology",
+        "order_count": 161,
+        "total_revenue_inr": 1046500
+      },
+      {
+        "test_code": "TST-ECHO",
+        "test_name": "2D Echocardiography",
+        "category": "Cardiology",
+        "order_count": 162,
+        "total_revenue_inr": 388800
+      },
+      {
+        "test_code": "TST-USG",
+        "test_name": "Ultrasound Whole Abdomen",
+        "category": "Radiology",
+        "order_count": 187,
+        "total_revenue_inr": 299200
+      },
+      {
+        "test_code": "TST-VITD",
+        "test_name": "Vitamin D & B12 Combo",
+        "category": "Pathology",
+        "order_count": 189,
+        "total_revenue_inr": 274050
+      },
+      {
+        "test_code": "TST-THYR",
+        "test_name": "Thyroid Panel (T3/T4/TSH)",
+        "category": "Pathology",
+        "order_count": 148,
+        "total_revenue_inr": 140600
+      },
+      {
+        "test_code": "TST-LFT",
+        "test_name": "Liver Function Test (LFT)",
+        "category": "Pathology",
+        "order_count": 165,
+        "total_revenue_inr": 140250
+      }
+    ]
+  },
+  "Q6_lookup_claims_by_city": [
+    {
+      "city": "Bengaluru",
+      "total_claims": 238,
+      "rejected_claims": 29,
+      "rejection_rate_pct": 12.18,
+      "total_claimed_inr": 752000,
+      "total_approved_inr": 537540,
+      "payout_ratio_pct": 71.48
+    },
+    {
+      "city": "Mumbai",
+      "total_claims": 150,
+      "rejected_claims": 15,
+      "rejection_rate_pct": 10.0,
+      "total_claimed_inr": 470600,
+      "total_approved_inr": 358620,
+      "payout_ratio_pct": 76.2
+    },
+    {
+      "city": "Hyderabad",
+      "total_claims": 121,
+      "rejected_claims": 14,
+      "rejection_rate_pct": 11.57,
+      "total_claimed_inr": 455400,
+      "total_approved_inr": 334180,
+      "payout_ratio_pct": 73.38
+    },
+    {
+      "city": "Gurugram",
+      "total_claims": 135,
+      "rejected_claims": 18,
+      "rejection_rate_pct": 13.33,
+      "total_claimed_inr": 407200,
+      "total_approved_inr": 318190,
+      "payout_ratio_pct": 78.14
+    },
+    {
+      "city": "Pune",
+      "total_claims": 121,
+      "rejected_claims": 15,
+      "rejection_rate_pct": 12.4,
+      "total_claimed_inr": 361900,
+      "total_approved_inr": 252610,
+      "payout_ratio_pct": 69.8
+    },
+    {
+      "city": "Noida",
+      "total_claims": 98,
+      "rejected_claims": 13,
+      "rejection_rate_pct": 13.27,
+      "total_claimed_inr": 329200,
+      "total_approved_inr": 232150,
+      "payout_ratio_pct": 70.52
+    },
+    {
+      "city": "New Delhi",
+      "total_claims": 82,
+      "rejected_claims": 13,
+      "rejection_rate_pct": 15.85,
+      "total_claimed_inr": 287700,
+      "total_approved_inr": 220730,
+      "payout_ratio_pct": 76.72
+    },
+    {
+      "city": "Jaipur",
+      "total_claims": 55,
+      "rejected_claims": 5,
+      "rejection_rate_pct": 9.09,
+      "total_claimed_inr": 162000,
+      "total_approved_inr": 119830,
+      "payout_ratio_pct": 73.97
+    }
+  ],
+  "Q7_lookup_specialty_revenue": {
+    "reconciled_completed_appointments": 1568,
+    "reconciled_total_revenue_inr": 5000050,
+    "by_specialty": [
+      {
+        "specialty": "Orthopaedics",
+        "completed_appointments": 356,
+        "total_revenue_inr": 1159700,
+        "avg_bill_inr": 3257.58,
+        "avg_wait_minutes": 29.8
+      },
+      {
+        "specialty": "Cardiology",
+        "completed_appointments": 198,
+        "total_revenue_inr": 677800,
+        "avg_bill_inr": 3423.23,
+        "avg_wait_minutes": 28.7
+      },
+      {
+        "specialty": "Dermatology",
+        "completed_appointments": 203,
+        "total_revenue_inr": 676500,
+        "avg_bill_inr": 3332.51,
+        "avg_wait_minutes": 31.0
+      },
+      {
+        "specialty": "Internal Medicine",
+        "completed_appointments": 238,
+        "total_revenue_inr": 675200,
+        "avg_bill_inr": 2836.97,
+        "avg_wait_minutes": 30.7
+      },
+      {
+        "specialty": "Endocrinology",
+        "completed_appointments": 184,
+        "total_revenue_inr": 591750,
+        "avg_bill_inr": 3216.03,
+        "avg_wait_minutes": 30.4
+      },
+      {
+        "specialty": "Paediatrics",
+        "completed_appointments": 164,
+        "total_revenue_inr": 504150,
+        "avg_bill_inr": 3074.09,
+        "avg_wait_minutes": 30.2
+      },
+      {
+        "specialty": "Neurology",
+        "completed_appointments": 102,
+        "total_revenue_inr": 374600,
+        "avg_bill_inr": 3672.55,
+        "avg_wait_minutes": 30.6
+      },
+      {
+        "specialty": "Pathology & Diagnostics",
+        "completed_appointments": 123,
+        "total_revenue_inr": 340350,
+        "avg_bill_inr": 2767.07,
+        "avg_wait_minutes": 29.2
+      }
+    ]
+  }
+}

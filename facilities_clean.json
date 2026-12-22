@@ -1,0 +1,112 @@
+[
+  {
+    "facility_id": "FAC-01",
+    "facility_name": "MedCare South Delhi Flagship",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "pincode": "110016",
+    "facility_type": "Diagnostic & Specialty",
+    "consultation_rooms": 48,
+    "nabl_accredited": true,
+    "opened_date": "2016-03-11"
+  },
+  {
+    "facility_id": "FAC-02",
+    "facility_name": "MedCare CyberCity Center",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "pincode": "122002",
+    "facility_type": "Multi-Specialty OPD",
+    "consultation_rooms": 36,
+    "nabl_accredited": true,
+    "opened_date": "2016-09-23"
+  },
+  {
+    "facility_id": "FAC-03",
+    "facility_name": "MedCare Sector 62 Hub",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "pincode": "201301",
+    "facility_type": "Diagnostic & Specialty",
+    "consultation_rooms": 28,
+    "nabl_accredited": true,
+    "opened_date": "2023-01-21"
+  },
+  {
+    "facility_id": "FAC-04",
+    "facility_name": "MedCare Bandra West Clinic",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pincode": "400050",
+    "facility_type": "Multi-Specialty OPD",
+    "consultation_rooms": 42,
+    "nabl_accredited": true,
+    "opened_date": "2021-11-04"
+  },
+  {
+    "facility_id": "FAC-05",
+    "facility_name": "MedCare Powai Diagnostics",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pincode": "400076",
+    "facility_type": "Diagnostic Center",
+    "consultation_rooms": 24,
+    "nabl_accredited": false,
+    "opened_date": "2017-06-03"
+  },
+  {
+    "facility_id": "FAC-06",
+    "facility_name": "MedCare Indiranagar Care",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "pincode": "560038",
+    "facility_type": "Multi-Specialty OPD",
+    "consultation_rooms": 40,
+    "nabl_accredited": true,
+    "opened_date": "2017-06-14"
+  },
+  {
+    "facility_id": "FAC-07",
+    "facility_name": "MedCare Whitefield Hub",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "pincode": "560066",
+    "facility_type": "Diagnostic & Specialty",
+    "consultation_rooms": 30,
+    "nabl_accredited": true,
+    "opened_date": "2019-07-07"
+  },
+  {
+    "facility_id": "FAC-08",
+    "facility_name": "MedCare Jubilee Hills Clinic",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "pincode": "500033",
+    "facility_type": "Multi-Specialty OPD",
+    "consultation_rooms": 34,
+    "nabl_accredited": true,
+    "opened_date": "2016-06-27"
+  },
+  {
+    "facility_id": "FAC-09",
+    "facility_name": "MedCare Koregaon Park Care",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "pincode": "411001",
+    "facility_type": "Diagnostic & Specialty",
+    "consultation_rooms": 26,
+    "nabl_accredited": false,
+    "opened_date": "2019-09-06"
+  },
+  {
+    "facility_id": "FAC-10",
+    "facility_name": "MedCare Malviya Nagar Center",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pincode": "302017",
+    "facility_type": "Diagnostic Center",
+    "consultation_rooms": 22,
+    "nabl_accredited": false,
+    "opened_date": "2022-04-20"
+  }
+]

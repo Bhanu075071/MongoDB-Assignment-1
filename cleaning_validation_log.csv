@@ -1,0 +1,23 @@
+collection,rule_id,issue_category,anomalies_found,remediation_action,records_quarantined,records_standardized_in_place
+facilities,CLN-01,Exact Duplicate Primary Keys,2,Deduplicated by facility_id (kept first),2,0
+facilities,CLN-02,City Casing & Whitespace Variants,2,Trimmed whitespace & mapped to Title Case canonical city,0,2
+doctors,CLN-03,Duplicate doctor_id Records,3,Deduplicated on doctor_id,3,0
+doctors,CLN-04,Broken Foreign Key (facility_id),1,Quarantined doctor referencing non-existent FAC-99,1,0
+doctors,CLN-05,Inconsistent Type (Stringified INR Fee),4,Stripped currency symbols/text and cast to integer,0,4
+doctors,CLN-06,Invalid Numerical Range (Fee <= 0),1,Quarantined negative consultation_fee_inr,1,0
+doctors,CLN-07,Spelling & Casing Variants (Specialty),4,"Mapped aliases (Ortho, Pediatrics, uppercase) to canonical enum",0,4
+patients,CLN-08,Duplicate patient_id Records,10,Deduplicated on patient_id,10,0
+patients,CLN-09,Missing Required Field (full_name),5,Quarantined records with null full_name,5,0
+patients,CLN-10,Invalid Date Range (Future DOB > 2026-03-31),5,Quarantined records with impossible future birth dates,5,0
+patients,CLN-11,Inconsistent Date Formats (DOB),12,"Standardized DD/MM/YYYY, YYYY.MM.DD & text dates to ISO-8601",0,12
+patients,CLN-12,Category Variants (Gender & City Aliases),10,Mapped M/F/delhi/bangalore/gurgaon to canonical enums,0,10
+appointments,CLN-13,Duplicate appointment_id Records,50,Deduplicated on appointment_id,50,0
+appointments,CLN-14,Missing Required Fields (date or patient_id),35,Quarantined records missing core scheduling keys,35,0
+appointments,CLN-15,Broken Foreign Keys (patient_id / doctor_id),40,Quarantined orphan appointments failing parent FK lookup,40,0
+appointments,CLN-16,Invalid Numerical Ranges (Bill < 0 or BP > 260),35,Quarantined physically/financially impossible records,35,0
+appointments,CLN-17,"Mixed Dates, Status Typos & String Bills",105,"ISO-8601 date cast, Competed->Completed, string ₹->int",0,105
+insurance_claims,CLN-18,Duplicate claim_id Records,25,Deduplicated on claim_id,25,0
+insurance_claims,CLN-19,Missing Required Field (insurer_name),15,Quarantined claims without payer identity,15,0
+insurance_claims,CLN-20,Broken Foreign Key (appointment_id),25,Quarantined orphan claims referencing non-existent appointments,25,0
+insurance_claims,CLN-21,Invalid Financial Range (approved > claimed),20,Quarantined claims violating approved_amount <= claimed_amount,20,0
+insurance_claims,CLN-22,Insurer Casing & Stringified Claim Amount,40,Canonicalized insurer names & cast claimed_amount_inr to int,0,40

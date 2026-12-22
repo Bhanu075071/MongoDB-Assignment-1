@@ -1,0 +1,32 @@
+{
+  "facilities": {
+    "raw": 12,
+    "quarantined": 2,
+    "standardized_in_place": 2,
+    "clean": 10
+  },
+  "doctors": {
+    "raw": 65,
+    "quarantined": 5,
+    "standardized_in_place": 8,
+    "clean": 60
+  },
+  "patients": {
+    "raw": 420,
+    "quarantined": 20,
+    "standardized_in_place": 22,
+    "clean": 400
+  },
+  "appointments": {
+    "raw": 2160,
+    "quarantined": 160,
+    "standardized_in_place": 105,
+    "clean": 2000
+  },
+  "insurance_claims": {
+    "raw": 1085,
+    "quarantined": 85,
+    "standardized_in_place": 40,
+    "clean": 1000
+  }
+}
